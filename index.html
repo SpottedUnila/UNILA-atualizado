@@ -1299,7 +1299,7 @@ button:hover{
 <script>
 let ytPlayer;
 let ytPodcastPlayer;
-const MUSIC_PLAYLIST_ID = "PLIXWDJpKgW_A";
+const MUSIC_PLAYLIST_ID = "PLyTsVCtgNA7Uzq69sB_NhyJJEpNr1ePPM";
 const PODCAST_PLAYLIST_ID = "PLyTsVCtgNA7Wf0kpU61OW_Er7JfxGigv6";
 let sharedMusicAutoplayPending = false;
 let sharedPodcastAutoplayPending = false;
@@ -1894,7 +1894,7 @@ gtag('config', 'G-FJT3X93608');
 
   <div id="radioPlayer" style="display:none; margin-bottom:80px; padding:20px;">
     <div class="music-player-title video-control-clone"><div class="radio-badge"><div class="radio-dot"></div><span class="video-control-label">Music</span></div><button type="button" class="video-control-button" onclick="toggleRadioSimples();" aria-label="Música"><span class="video-control-glyph">🎧</span></button></div>
-    <iframe id="ytRadio" width="100%" height="200" src="https://www.youtube.com/embed/videoseries?list=PLIXWDJpKgW_A&enablejsapi=1" frameborder="0" allow="autoplay" allowfullscreen></iframe>
+    <iframe id="ytRadio" width="100%" height="200" src="https://www.youtube.com/embed/videoseries?list=PLyTsVCtgNA7Uzq69sB_NhyJJEpNr1ePPM&enablejsapi=1" frameborder="0" allow="autoplay" allowfullscreen></iframe>
     <p class="current-video-title" aria-live="polite"><span id="musicNowPlayingLabel" class="current-video-label">🎵 Tocando agora</span><span id="musicNowPlayingTitle" class="current-video-name">Carregando título...</span></p>
     <button id="shareMusicPlaylistButton" type="button" class="music-share-button" onclick="shareMusicPlaylist()">📤 Compartilhar playlist</button>
   </div>
@@ -2476,7 +2476,7 @@ gtag('config', 'G-FJT3X93608');
     // Atualização do PWA: rede primeiro; cache apenas como fallback offline.
     function setupPWAUpdate() {
       if (!('serviceWorker' in navigator)) return;
-      navigator.serviceWorker.register('./service-worker37.js?v=426', { updateViaCache: 'none' }).then(function(reg) {
+      navigator.serviceWorker.register('./service-worker37.js?v=427', { updateViaCache: 'none' }).then(function(reg) {
         reg.update();
         reg.addEventListener('updatefound', function() {
           var newWorker = reg.installing;
