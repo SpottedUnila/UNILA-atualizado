@@ -1,4 +1,4 @@
-const CACHE_NAME = 'spotted-unila-cache-v425';
+const CACHE_NAME = 'spotted-unila-cache-v426';
 const APP_SHELL = [
   './',
   './index.html',
